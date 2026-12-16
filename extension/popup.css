@@ -1,0 +1,58 @@
+@font-face { font-family: Inter; src: url('inter.woff2') format('woff2'); font-weight: 100 900 }
+@font-face { font-family: Arabic; src: url('arabic.woff2') format('woff2'); font-weight: 100 900 }
+* { box-sizing: border-box }
+:root { font: 14px/1.5 Inter,sans-serif; color: #351f2c; background: #fffdfb;
+  -webkit-font-smoothing: antialiased; font-synthesis: none; --rose: #a32a51; --line: #efdee1 }
+body { margin: 0; width: 378px; background: linear-gradient(#fff4f2, #fffdfb 66%); }
+header, footer, footer > span, button, label, .meta, .or { display: flex; align-items: center; gap: 7px }
+header, footer { justify-content: space-between; padding: 12px 19px }
+header { font-size: 18px; font-weight: 740; letter-spacing: -.045em; justify-content: start }
+svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8 }
+button { background: none; color: var(--rose); font: inherit; font-size: 13px; font-weight: 610;
+  justify-content: center; padding: 6px 4px; border: 0; border-radius: 9px; cursor: pointer }
+button:hover { background: #f8e8eb }
+button:disabled { opacity: .65; cursor: progress }
+button:focus-visible, label:has(:focus-visible), ol:focus-visible { outline: 3px solid #bf3866; outline-offset: 2px }
+#undo { margin-inline-start: auto; border: 1px solid #eed4da; padding: 6px 10px }
+main { padding: 5px 20px 18px }
+h1 { font: 500 39px/1.12 Newsreader, Georgia, serif; letter-spacing: -.04em; margin: 5px 0 15px }
+h1 em { font-weight: 440; color: var(--rose) }
+.tabs, .directions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+.tabs { background: #f5e7e7; padding: 4px; border-radius: 12px; gap: 3px; grid-template-columns: 44fr 56fr }
+label { cursor: pointer; border-radius: 9px; justify-content: center; font-size: 13px; font-weight: 560;
+  color: #6a505d; padding: 9px 0; position: relative }
+label:has(:checked) { color: #772040; background: white; box-shadow: 0 1px 4px #6c17341b }
+label:hover { color: var(--rose) }
+input { position: absolute; width: 1px; height: 1px; opacity: 0 }
+p, footer { color: #6c5761; margin: 8px 0 0; font-size: 12.5px; line-height: 1.55 }
+#hint { margin: 9px 0 18px }
+.primary { background: #67223e; color: #fff; font-size: 16px; font-weight: 610; width: 100%;
+  padding: 13px 10px; border-radius: 13px; gap: 10px; box-shadow: 0 3px 7px #4c092417 }
+.primary:hover { background: #852349 }
+.primary svg { width: 21px; height: 21px }
+.detail { text-align: center }
+.or { gap: 12px; color: #7e606d; font-size: 12px; font-weight: 540; margin: 17px 0 13px }
+.or::before, .or::after { content: ''; flex: 1; height: 1px; background: var(--line) }
+.directions button { background: #fff; border: 1px solid #e9ced6; border-radius: 14px; padding: 13px 8px 9px;
+  flex-direction: column; font-size: 14px; gap: 1px; color: #442334; box-shadow: 0 2px 3px #4c092408 }
+.directions button:hover { border-color: #c1718b; background: #fff5f7 }
+.directions svg { width: 30px; height: 26px; color: #b4345c; margin-bottom: 7px; stroke-width: 2 }
+.directions span { font-size: 12px; font-weight: 475; color: #795766; line-height: 23px }
+.directions :lang(ar) { font-family: Arabic,sans-serif; font-size: 14px }
+footer { border-top: 1px solid var(--line); margin: 0; padding-block: 9px }
+footer > span { font-weight: 520; gap: 5px }
+footer > span svg { width: 15px }
+#status:empty, ol:empty { display: none }
+#status { background: #fae6e9; border-radius: 9px; color: #89213f; padding: 10px 12px; margin: 14px 0 0 }
+#status.done { background: #e5f3ec; color: #235448 }
+#back { margin-bottom: 14px }
+#summary { font-size: 32px; margin-bottom: 0; outline: none }
+.meta { margin-bottom: 16px; font-size: 12px; color: #65515c; font-weight: 560; white-space: nowrap }
+.meta b { color: #96234a; background: #f7e2e6; padding: 3px 7px; border-radius: 6px; text-transform: uppercase }
+#size { margin-left: auto; font-variant-numeric: tabular-nums }
+ol { max-height: 233px; padding: 0; margin: 13px 0 0; overflow: auto; list-style: none; border-block: 1px solid var(--line); scrollbar-color: #dba3b2 transparent; scrollbar-width: thin }
+li { padding: 11px 5px 12px 0; overflow-wrap: anywhere; font-size: 13px }
+li + li { border-top: 1px solid var(--line) }
+li strong { color: var(--rose); font-weight: 645 }
+li p { margin-top: 2px; color: #463941 }
+li code { display: block; margin-top: 4px; font: 11.5px/1.45 monospace; color: #766470 }

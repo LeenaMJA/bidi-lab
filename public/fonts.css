@@ -1,0 +1,18 @@
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: block;
+  src: url("inter.woff2") format("woff2");
+}
+@font-face {
+  font-family: Noto;
+  font-weight: 100 900;
+  font-display: block;
+  src: url("arabic.woff2") format("woff2");
+}
+html {
+  font-family: Inter, Noto, sans-serif;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <defs>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#f3a790"/><stop offset="1" stop-color="#fbe3cb"/>
+    </linearGradient>
+    <linearGradient id="sand" x2="0" y2="1">
+      <stop stop-color="#edb5b2"/><stop offset="1" stop-color="#f9d7cd"/>
+    </linearGradient>
+    <linearGradient id="mauve" x2="0.4" y2="1">
+      <stop stop-color="#d77784"/><stop offset="1" stop-color="#ea9a98"/>
+    </linearGradient>
+    <path id="leaf" d="M0 0C15-25 45-23 57-3l-8-5 4 6-10-9 3 6-10-8 4 8-10-9 1 6-5-6 1 6-6-4 1 4-7-3L0 2Z"/>
+    <g id="palm" fill="currentColor">
+      <path d="M-1-2Q11 49 0 116h9Q15 42 1-2Z"/>
+      <use href="#leaf" transform="rotate(-64) scale(.78)"/>
+      <use href="#leaf" transform="rotate(-22)"/>
+      <use href="#leaf" transform="rotate(10)"/>
+      <use href="#leaf" transform="rotate(39) scale(.92)"/>
+      <use href="#leaf" transform="rotate(66) scale(.74)"/>
+      <use href="#leaf" transform="scale(-1 1) rotate(-44) scale(.88)"/>
+      <use href="#leaf" transform="scale(-1 1) rotate(-5)"/>
+      <use href="#leaf" transform="scale(-1 1) rotate(31)"/>
+      <use href="#leaf" transform="scale(-1 1) rotate(58) scale(.77)"/>
+    </g>
+    <filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <clipPath id="hills"><path d="M0 88Q45 108 100 114T204 132Q304 143 400 75v145H0z"/></clipPath>
+  </defs>
+  <circle cx="263" cy="103" r="63" fill="url(#sun)"/>
+  <path d="m188 66 83 1-48 3h-66zm90 24 63-2 25 2-53 2z" fill="#fff5ed" opacity=".64"/>
+  <path d="M132 49q6-1 10 4 2-6 9-7m-38 15q4-1 8 3 2-4 7-5m42-26q5-1 8 3 1-4 8-6" stroke="#a05261" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M0 88Q42 96 78 111C131 129 162 96 221 114S302 133 400 75v145H0Z" fill="#f5ccc2"/>
+  <path d="M0 97Q25 111 70 114T147 137C252 163 310 62 400 94v126H0Z" fill="url(#sand)"/>
+  <path d="M400 94q-41-11-95 12c-22 10-23 19 10 19l85 5" fill="#eca7a3"/>
+  <path d="M0 128c74-26 138 38 201 28s160-49 199-30v94H0Z" fill="#df8e92"/>
+  <path d="M0 123c92-16 180 90 275 53 28-12 91-48 125-29v73H0Z" fill="url(#mauve)"/>
+  <g color="#c46c7f">
+    <use href="#palm" transform="translate(261 144) scale(-.22 .22)"/>
+    <use href="#palm" transform="translate(283 137) scale(.31)"/>
+    <use href="#palm" transform="translate(302 143) scale(.27)"/>
+  </g>
+  <path d="M0 146Q83 139 157 190C265 239 315 119 400 120v100H0Z" fill="#c46979"/>
+  <path d="M400 120c-45 1-91 36-109 48s49-1 76 10l33-2" fill="#db8188"/>
+  <g color="#a75067">
+    <use href="#palm" transform="translate(104 120) rotate(2) scale(.65)"/>
+    <use href="#palm" transform="translate(7 100) rotate(8) scale(.7)"/>
+  </g>
+  <path d="M0 136Q75 137 130 184q42 36 112 36H0Z" fill="#a44c63"/>
+  <path d="M0 162q79-4 144 34Q227 237 319 187q32-15 81-13v46H0Z" fill="#8e435a"/>
+  <use href="#palm" color="#7b354e" transform="translate(54 73) rotate(-4) scale(1.05)"/>
+  <use href="#palm" color="#9d4860" transform="translate(373 134) rotate(9) scale(-.6 .6)"/>
+  <path d="M0 162q47-9 94 21c35 21 74 30 124 37H0Z" fill="#7b354e"/>
+  <path d="M271 220q49-40 129-49v49Z" fill="#77334a"/>
+  <path d="M0 88h400v132H0z" clip-path="url(#hills)" filter="url(#texture)" opacity=".16" style="mix-blend-mode:multiply"/>
+</svg>

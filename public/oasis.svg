@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" fill="none">
+  <title>Palm Oasis</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#9db4d1"/><stop offset=".45" stop-color="#f9be9f"/><stop offset="1" stop-color="#ffda91"/>
+    </linearGradient>
+    <linearGradient id="sand" x2=".1" y2="1">
+      <stop stop-color="#ffac71"/><stop offset="1" stop-color="#c25339"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff9ce"/><stop offset="1" stop-color="#ffd08c"/>
+    </linearGradient>
+    <path id="frond" d="M0 0Q35-53 95-11L77-16l8 6-19-9 8 10-18-13 8 11-16-11 4 10-12-12 3 10-10-8 1 7-9-4Z"/>
+    <g id="palm">
+      <path d="M-4 0Q14 82-8 198H12Q19 110 2 0" fill="currentColor"/>
+      <g fill="currentColor">
+        <use href="#frond" transform="rotate(-63) scale(.82)"/>
+        <use href="#frond" transform="rotate(-24) scale(.98)"/>
+        <use href="#frond" transform="rotate(15)"/>
+        <use href="#frond" transform="rotate(49) scale(.87)"/>
+        <use href="#frond" transform="rotate(76) scale(.72)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(-39) scale(.93)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(1)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(40)"/>
+        <use href="#frond" transform="scale(-1 1) rotate(65) scale(.82)"/>
+      </g>
+    </g>
+    <g id="arch">
+      <path fill="#b95b44" d="M0 72V25Q0 7 20 0Q40 7 40 25V72"/>
+      <path fill="#513441" d="M7 72V27Q7 12 24 6Q40 13 40 25V72"/>
+      <path fill="#1b3841" d="M12 72V36H39V72Z"/>
+      <path stroke="#df9063" stroke-width="2" d="M24 37V72"/>
+    </g>
+    <g id="bush" fill="currentColor">
+      <path d="M0 0q8-20 21-18q-1-10 11-10q12-18 19-4q15-4 20 4q11 0 19 11Q110-21 130 0Z"/>
+    </g>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h720v336H0z"/>
+  <circle cx="286" cy="107" r="66" fill="url(#sun)"/>
+  <path fill="#ffe7c4" opacity=".56" d="m108 75 173-3-40 3h93l-46 4h-81zm297-45h149l-27 3H407l-37-1zM15 40l100 1-27 3z"/>
+  <path stroke="#473447" stroke-width="2.1" stroke-linecap="round" d="M396 55q8 0 12 6 5-10 16-10m-55 26q5-1 10 4 2-6 10-7m38-38q5-1 10 4 2-6 10-7"/>
+  <!-- Sandstone terraces in the distance. -->
+  <path fill="#d5806d" d="M0 114 119 85 197 145 244 160 300 140l18-18 18-3 9 15 23 2 34 26 36-9 14-35 31-13 48 20 103-58 86 8v221H0Z"/>
+  <path fill="#ed9567" d="M0 25 119 65l11 17 7 28 23 2 14 22 9 16 27 4 14 25 21 9 23 51H0Z"/>
+  <path fill="#a95052" d="m0 53 43 3 20 15 16-6 10 13 20-7 4 42 15 14 4 26 24 11 14 36 74 54H0Z"/>
+  <path fill="#69374c" opacity=".65" d="m0 112 74 1 31 48 17 4 28 44 96 37v53H0Z"/>
+  <path fill="url(#sand)" d="m482 159 34-24 19-44 18-8 7-18 10-16 23-4 5 10 29-6 22 9 11-23 60-9v243H459Z"/>
+  <path fill="#b35847" d="m528 178 36-76 6-49 8 58 12-59 1 48 15-9 17-38 12 17 12-6 1 56 28 2 16-79 28-13v223Z"/>
+  <path fill="#843f43" d="M574 225l55-100 23-2 26-41 22 13 20-23v167Z"/>
+  <path fill="#ee9967" d="M99 218Q249 197 370 201T720 207v129H0Z"/>
+  <g color="#93504b">
+    <use href="#palm" transform="translate(224 176) scale(.34)"/>
+    <use href="#palm" transform="translate(254 196) scale(.24)"/>
+    <use href="#palm" transform="translate(504 159) scale(.43)"/>
+  </g>
+  <g color="#364345">
+    <use href="#bush" x="120" y="249"/><use href="#bush" x="500" y="237"/>
+    <use href="#palm" transform="translate(595 152) scale(.6)"/>
+    <use href="#palm" transform="translate(163 142) scale(.61)"/>
+  </g>
+  <!-- Terracotta courtyard and arched villa. -->
+  <path fill="#a44436" d="m164 246 124-46 73 2 62-4 180 34v43H164z"/>
+  <path fill="#ffbf7b" d="M197 217h165v47H197zm275-33h95v82h-95Z"/>
+  <path fill="#e78650" d="M521 184h46v82h-46zM197 217h49v47h-49z"/>
+  <path fill="#ffdaa0" d="M293 155h150v102H293z"/>
+  <path fill="#d87747" d="M443 155h53v109h-53z"/>
+  <path fill="#ffb874" d="M289 150h157v12H289z"/>
+  <path fill="#b24b39" d="M446 150h54v12h-54z"/>
+  <path fill="#ffc689" d="M331 106h84v47h-84z"/>
+  <path fill="#d57742" d="M415 106h31v44h-31z"/>
+  <path fill="#ffdf9d" d="M327 104h90v7h-90z"/>
+  <path fill="#bd5939" d="M417 104h33v7h-33z"/>
+  <path fill="#703a3c" d="M342 122h11v18h-11zm26 0h11v18h-11zm26 0h11v18h-11zm65 54h12v28h-12zm71 19h14v24h-14z"/>
+  <use href="#arch" x="302" y="174"/><use href="#arch" x="348" y="174"/><use href="#arch" x="394" y="174"/>
+  <use href="#arch" transform="translate(253 224) scale(.55)"/><use href="#arch" transform="translate(481 206) scale(.75)"/>
+  <path fill="#ffc786" d="M290 242h155v7H290zm-11 10h175v8H279z"/>
+  <path fill="#c36044" d="M290 248h155v5H290zm-11 11h175v6H279z"/>
+  <path fill="#ffbd79" d="M0 264h720v72H0z"/>
+  <path fill="#ffebba" d="M230 276h263l130 60H78z"/>
+  <path fill="#238486" d="M243 279h232l96 57H129z"/>
+  <path fill="#55b3aa" d="M237 285h241l73 51H144z"/>
+  <path fill="#ffd28d" opacity=".8" d="m312 285 83 1-23 2h-56l-37 2 24-3zm-35 20 94-1 21 2-77 2zm-14 16 50-1 29 4h-60zm131-6 31-1 25 3h-41z"/>
+  <g color="#193942">
+    <use href="#palm" transform="translate(101 94) scale(1.04)"/>
+    <use href="#palm" transform="translate(634 72) scale(1.16)"/>
+    <use href="#palm" transform="translate(549 170) scale(.6)"/>
+    <use href="#bush" transform="translate(95 269) scale(.9 1.1)"/>
+    <use href="#bush" transform="translate(522 285) scale(1.35 1.7)"/>
+  </g>
+  <g color="#102b36">
+    <use href="#palm" transform="translate(-3 165) scale(1.1)"/>
+    <use href="#palm" transform="translate(719 147) scale(.93)"/>
+    <use href="#bush" transform="translate(-57 292) scale(1.7 2.5)"/>
+    <use href="#bush" transform="translate(540 335) scale(1.8 2.5)"/>
+    <use href="#bush" transform="translate(-40 353) scale(2.1 2.3)"/>
+  </g>
+  <path fill="#152f37" d="M0 289v47h109l113-40-52 3-40-23zm720 47H575l-93-44 70 9-30-17 198-28z"/>
+  <path filter="url(#grain)" opacity=".095" d="M0 0h720v336H0z"/>
+</svg>

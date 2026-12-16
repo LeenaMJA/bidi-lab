@@ -1,0 +1,89 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #192334; line-height: 1.65; font-size: 15px }
+button, input { font: inherit; color: inherit }
+button { background: none; border: 0; padding: 0; cursor: pointer; font-weight: 600 }
+:focus-visible { outline: 3px solid #5e45db; outline-offset: 3px }
+svg { flex: none }
+h1, p { margin: 0 }
+h1 { font-size: 21px; line-height: 1.6; font-weight: 750 }
+main { margin-inline: auto; padding: 20px 16px; max-inline-size: 438px }
+[data-fixture="nav"] { max-inline-size: 850px }
+.panel {
+  background: white; border-radius: 16px; border: 1px solid #dde0e9;
+  overflow-wrap: anywhere;
+  box-shadow: 0 3px 5px #19234a08, 0 6px 15px #19234a0a;
+}
+.action {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  background: #5042ce; color: white; padding: 10px 16px; border-radius: 9px; font-size: 14px;
+}
+.action:hover { background: #4132af }
+[dir="rtl"] [data-icon="mirror"] { transform: scaleX(-1) }
+
+/* Navigation */
+.nav, .nav strong, .nav button { display: flex; align-items: center; gap: 6px }
+.nav { flex-wrap: wrap; padding: 20px; gap: 18px }
+.nav button { min-block-size: 28px; max-inline-size: 100% }
+.nav button, .action { white-space: normal; overflow-wrap: anywhere }
+.nav strong { color: #5042ce; font-size: 20px; margin-inline-end: auto }
+.nav button[aria-pressed=true]:not(.action) { color: #5042ce; text-decoration: underline; text-underline-offset: 6px }
+.nav .action[aria-pressed=true] { background: #312482 }
+@media (max-width: 650px) {
+  .nav { gap: 15px; justify-content: space-between }
+  .nav strong { flex-basis: 100% }
+  .nav .action { flex: 1 0 100% }
+  .nav button { font-size: 14px }
+}
+
+/* Booking */
+.booking, .mixed { padding: 24px }
+.booking { display: grid; grid-template-columns: minmax(0, 1fr); gap: 17px }
+.booking label { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; font-size: 14px; font-weight: 600 }
+.booking input {
+  border-radius: 8px; border: 1px solid #c3cad8; background: #fcfcfe;
+  inline-size: 100%; min-inline-size: 0; padding: 10px 12px; font-weight: 450;
+}
+.booking output { color: #12735b }
+
+/* Listing */
+.photo { position: relative; margin: -1px -1px 0 }
+.photo img { display: block; inline-size: 100%; block-size: auto; border-radius: 16px 16px 0 0 }
+.photo button {
+  display: grid; place-items: center; position: absolute; inset-inline-end: 14px; inset-block-start: 14px;
+  inline-size: 34px; block-size: 34px; border-radius: 50%; background: #fffc; color: #29283e;
+}
+.photo button[aria-pressed=true] svg { fill: #e54056; color: #e54056 }
+.inner { padding: 16px 19px 18px }
+.headline, .listing footer { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+.rating, .location { display: flex; align-items: center; gap: 5px }
+.headline h1 { min-inline-size: 0 }
+.rating { flex: none; font-size: 14px; font-weight: 700; background: white; padding: 3px 0 }
+.rating svg { color: #f9a21b; inline-size: 17px }
+.location, .listing footer { font-size: 13px; color: #657085 }
+.location svg { inline-size: 15px }
+.listing footer { border-block-start: 1px solid #e6e8ee; margin-block-start: 15px; padding-block-start: 15px; flex-wrap: wrap }
+.listing footer bdi { font-weight: 750; color: #182139; font-size: 16px }
+.listing footer .action { padding: 9px 12px }
+#amenities { margin-block-start: 15px; font-size: 14px }
+
+/* Mixed text */
+.mixed h1 { display: flex; align-items: center; gap: 10px }
+.mixed h1 svg { color: #5042ce; width: 25px; height: 25px }
+.mixed p { margin-block-start: 16px; line-height: 1.9; color: #51596c }
+.mixed [data-isolate] { color: #392eb4; font-weight: 600; overflow-wrap: anywhere }
+
+@media (pointer: coarse) {
+  .nav button, .photo button, .action, .booking input {
+    min-block-size: 44px; min-inline-size: 44px;
+  }
+}
+
+/* Fault injection. These physical coordinates and overrides only affect the before fixtures. */
+[dir="rtl"] .before .nav [data-icon="mirror"] { transform: none }
+[dir="rtl"] .before .nav [data-name="clock"] { transform: scaleX(-1) }
+@media (max-width: 520px) {
+  [dir="rtl"] .before .nav { min-inline-size: 430px }
+  .before .booking [data-clip] { inline-size: 85px; white-space: nowrap; overflow: hidden }
+  .before .headline { position: relative }
+  .before .rating { position: absolute; right: 0; }
+}

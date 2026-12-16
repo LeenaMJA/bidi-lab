@@ -1,0 +1,32 @@
+{
+  "name": "bidi-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "terminal": "tsc && node work/build/src/terminal.js",
+    "build": "tsc && node work/build/src/build.js",
+    "test": "npm run build && node work/build/src/run.js && node --test work/build/tests/*.test.js",
+    "demo": "npm run browser && npm run build && node work/build/src/run.js --open",
+    "update": "npm run build && node work/build/src/run.js --update",
+    "browser": "playwright install chromium --only-shell",
+    "build:extension": "tsc && node work/build/src/build-extension.js",
+    "test:extension": "npm run build && node --test work/build/tests/extension.test.js work/build/tests/direction.test.js",
+    "review": "npm run build && node work/build/src/review.js",
+    "review:browsers": "npm run browser && playwright install firefox webkit"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@fontsource-variable/noto-sans-arabic": "5.3.1",
+    "@types/node": "22.20.8",
+    "@types/pngjs": "6.0.5",
+    "pixelmatch": "7.1.0",
+    "playwright": "1.66.0",
+    "pngjs": "7.0.0",
+    "typescript": "5.9.3"
+  }
+}
